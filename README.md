@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-device-lifecycle-manager) | [README](https://github.com/simoouahbiGHALINOA/eco-device-lifecycle-manager#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-device-lifecycle-manager/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Device Lifecycle Manager
+
+**About 🧭:** Device Lifecycle Manager is an ECO-SYS project concept for Firmware, 🧩 operating systems, and binaries, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-device-lifecycle-manager/](https://simoouahbighalinoa.github.io/eco-device-lifecycle-manager/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍓
+
+🐹 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
